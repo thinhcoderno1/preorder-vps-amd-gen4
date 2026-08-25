@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Design Tokens from InterData × AMD EPYC Design System */
+  --ink: #0A0A0A;
+  --black: #000000;
+  --surface-2: #141518;
+  --surface-3: #1E2024;
+  --white: #FFFFFF;
+  --paper: #F5F6F7;
+
+  /* Typography Colors */
+  --text-on-dark: #FFFFFF;
+  --text-on-dark-muted: #B4B8BF;
+  --text-on-light: #0A0A0A;
+  --text-on-light-muted: #4A4F55;
+
+  /* Borders */
+  --border-dark: rgba(255, 255, 255, 0.10);
+  --border-light: #E6E8EB;
+
+  /* AMD Accent */
+  --accent: #ED1C24;
+  --accent-hover: #C6141B;
+  --accent-soft: rgba(237, 28, 36, 0.10);
+
+  /* Signal */
+  --signal-up: #16A34A;
+}
+
+/* Base resets & typography */
+html {
+  scroll-behavior: smooth;
+  color-scheme: light dark;
+}
+
+body {
+  background-color: var(--ink);
+  color: var(--text-on-dark);
+  font-family: var(--font-be-vietnam), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-inter), sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Pause marquee on hover */
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Blend mask for seamless hero image integration */
+.hero-image-mask {
+  mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 98%);
+  -webkit-mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 98%);
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
