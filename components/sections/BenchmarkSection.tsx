@@ -37,7 +37,7 @@ export function BenchmarkSection() {
     <section className="bg-ink text-text-on-dark py-20 lg:py-28 border-b border-border-dark">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div className="max-w-3xl mb-14 space-y-3">
+        <div className="max-w-4xl mb-14 space-y-3">
           <Badge variant="accent">
             <BarChart3 className="w-3.5 h-3.5" />
             <span>KIỂM THỬ THỰC TẾ</span>

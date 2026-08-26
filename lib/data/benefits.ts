@@ -11,7 +11,7 @@ export const GENERAL_BENEFITS: BenefitItem[] = [
     id: "benefit-stability",
     iconName: "Activity",
     title: "Ổn Định 24/7",
-    subtitle: "Cam kết Uptime 99.9%",
+    subtitle: "Uptime 99.9%",
     description:
       "Hạ tầng phần cứng máy chủ đồng bộ nguyên chiếc cùng nguồn điện dự phòng N+1 tại Datacenter tiêu chuẩn, đảm bảo website và ứng dụng của bạn luôn trực tuyến thông suốt.",
   },
@@ -29,7 +29,7 @@ export const GENERAL_BENEFITS: BenefitItem[] = [
     title: "Full Root Access",
     subtitle: "Toàn quyền quản trị máy chủ",
     description:
-      "Bạn được trao quyền Root / Administrator cao nhất, tự do cài đặt bất kỳ phần mềm, thư viện runtime (Node.js, Python, Docker, Go) hoặc tùy biến cấu hình hệ điều hành theo nhu cầu.",
+      "Bạn được trao toàn quyền Root trên máy chủ Linux, tự do cài đặt phần mềm, thư viện runtime (Node.js, Python, Docker, Go) hoặc tùy biến cấu hình hệ điều hành theo nhu cầu.",
   },
   {
     id: "benefit-support",

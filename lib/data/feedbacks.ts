@@ -1,72 +1,83 @@
 export interface CustomerFeedback {
   id: string;
   author: string;
-  position: string;
   company: string;
   content: string;
   rating: number;
-  avatarText: string;
+  logo: string;
 }
 
 export const CUSTOMER_FEEDBACKS: CustomerFeedback[] = [
   {
-    id: "fb-1",
-    author: "Đồng Hải Triều",
-    position: "Giám Đốc Điều Hành",
-    company: "ĐỒNG HỒ HẢI TRIỀU",
+    id: "le-minh-hung",
+    author: "Lê Minh Hưng",
+    company: "SEO Việt",
+    logo: "/social-proof/logos/logo-seoviet.png",
     content:
-      "Chất lượng dịch vụ rất tốt! Đội ngũ hỗ trợ mau chóng, phối hợp nhịp nhàng để hỗ trợ mấy ca khó! Linh hoạt xử lý mấy tình huống ngoài phạm vi trách nhiệm luôn. Rất tuyệt vời.",
+      "Sau 1 thời gian trải nghiệm và đã sử dụng dịch vụ của InterData thì Hưng đánh giá chất lượng dịch vụ khá là tốt. Hưng cũng dùng dịch vụ rất nhiều bên ở Việt Nam rồi thì thấy dịch vụ không thua kém bất kể bên nào, nhiều khi còn nhỉnh hơn các bên. Hệ thống ổn định, đặc biệt giá thành tốt hơn so với các bên trên thị trường. Mong muốn của Hưng cũng như tất cả khách hàng là InterData sẽ duy trì sự ổn định bền vững ở hiện tại và tương lai.",
     rating: 5,
-    avatarText: "HT",
   },
   {
-    id: "fb-2",
-    author: "Trần Mạnh Hùng",
-    position: "Founder & CEO",
-    company: "DIGIZONE VIỆT NAM",
+    id: "vinh-minh-dao",
+    author: "Vĩnh Minh Đạo",
+    company: "RealDev",
+    logo: "/social-proof/logos/logo-realdev.png",
     content:
-      "Bên mình là Agency về thiết kế web và Ads nên rất chú trọng về tính ổn định, bảo mật của VPS để đảm bảo dịch vụ cho khách hàng. Từ khi dùng InterData, hạ tầng rất mạnh, thường xuyên cập nhật server mới, tốc độ kết nối nhanh và đội ngũ support nhiệt tình.",
+      "Với tư cách là đơn vị sử dụng trực tiếp và cung cấp dịch vụ website đến khách hàng toàn quốc, mình đã sử dụng dịch vụ của các đơn vị cung cấp VPS, Hosting, Dedicate từ trong nước đến nước ngoài. Sau khi sử dụng dịch vụ VPS tại InterData, mình rất ấn tượng với cấu hình chuẩn chỉnh và giá trị thực tế của dịch vụ. Mình đánh giá rất cao thái độ cầu thị của toàn thể công ty InterData và chất lượng sản phẩm dịch vụ.",
     rating: 5,
-    avatarText: "MH",
   },
   {
-    id: "fb-3",
-    author: "Tạ Quốc Khánh",
-    position: "Giám Đốc Công Nghệ",
-    company: "CÔNG TY CỔ PHẦN JOBKEY",
+    id: "trinh-bao",
+    author: "Trịnh Bảo",
+    company: "BALICO",
+    logo: "/social-proof/logos/balico.png",
     content:
-      "Tôi đang sử dụng nhiều VPS tại Interdata chạy hàng nghìn trang web từ 2022 đến nay. Cảm nhận của tôi về dịch vụ là rất tốt, website hoạt động ổn định, đội ngũ hỗ trợ kỹ thuật nhiệt tình và nhanh chóng.",
+      "Mình thấy khá hài lòng với dịch vụ Cloud AMD của InterData. Website chạy ổn định, hiệu suất và các tính năng đều đáp ứng tốt nhu cầu của mình. Có lúc cũng gặp vài trục trặc nhỏ, nhưng đội ngũ kỹ thuật xử lý rất nhanh và nhiệt tình. Nhìn chung, dùng dịch vụ của InterData mình cảm thấy rất yên tâm.",
     rating: 5,
-    avatarText: "QK",
   },
   {
-    id: "fb-4",
+    id: "truong-phong",
+    author: "Trường Phong",
+    company: "Công ty TNHH Giải pháp Công nghệ Trường Phong",
+    logo: "/social-proof/logos/logo-themewpgiare-truongphong.png",
+    content:
+      "Từ lúc chuyển qua dùng VPS của InterData, mình thấy website chạy mượt hơn hẳn, hiếm khi gặp lỗi. Đội ngũ hỗ trợ cũng rất chuyên nghiệp, lúc nào cần là phản hồi liền. Hiện tại thì mình hoàn toàn hài lòng với dịch vụ này.",
+    rating: 5,
+  },
+  {
+    id: "thang-nguyen",
     author: "Thắng Nguyễn",
-    position: "Quản Lý Hệ Thống",
-    company: "UMIX VIỆT NAM",
+    company: "UMIX Việt Nam",
+    logo: "/social-proof/logos/logo-umix-vietnam.png",
     content:
-      "Tôi đã chuyển toàn bộ website Umix sang chạy ở InterData. Điều tôi hài lòng nhất chính là sự nhiệt tình của các bạn, hỗ trợ xử lý mọi vấn đề một cách nhanh chóng ngay cả lúc nửa đêm.",
+      "Tôi đã chuyển website Umix sang chạy ở InterData, điều tôi hài lòng nhất chính là sự nhiệt tình của các nhân viên, hỗ trợ mọi vấn đề một cách nhanh chóng ngay cả lúc nửa đêm.",
     rating: 5,
-    avatarText: "TN",
   },
   {
-    id: "fb-5",
-    author: "Nguyễn Cao Khánh",
-    position: "Technical Lead",
-    company: "GOLDEN TOWN",
+    id: "tran-manh-hung",
+    author: "Trần Mạnh Hùng",
+    company: "Digizone Việt Nam",
+    logo: "/social-proof/logos/logo-digizone-vietnam.png",
     content:
-      "Mình dùng VPS bên InterData một thời gian rồi, thấy ổn định với tốc độ xử lý nhanh phết. Bảo mật với hiệu suất cũng tốt nữa. Thích nhất là support 24/7 rất nhiệt tình, nhờ vậy mà mình đỡ lo khi vận hành.",
+      "Bên mình là Agency về thiết kế web và Ads nên rất chú trọng về tính ổn định, bảo mật của VPS, Hosting để đảm bảo chất lượng dịch vụ với khách hàng. Từ khi dùng dịch vụ của InterData thì mình thấy hạ tầng mạnh, cập nhật các dòng cấu hình server mới, tốc độ kết nối nhanh và đội ngũ hỗ trợ nhiệt tình. Mình tin tưởng vào chất lượng dịch vụ của InterData sẽ luôn đảm bảo ổn định và bảo mật cao.",
     rating: 5,
-    avatarText: "CK",
   },
   {
-    id: "fb-6",
-    author: "Hoàng Minh Tuấn",
-    position: "Trưởng Phòng Kỹ Thuật",
-    company: "E-COMMERCE VIETNAM",
+    id: "dang-hai-trieu",
+    author: "Đặng Hải Triều",
+    company: "Đồng Hồ Hải Triều",
+    logo: "/social-proof/logos/logo-donghohaitrieu.png",
     content:
-      "Từ lúc chuyển qua dùng VPS của InterData, mình thấy website chạy mượt hơn hẳn, hiếm khi gặp lỗi. Đội ngũ hỗ trợ cũng rất chuyên nghiệp, lúc nào cần là phản hồi liền trong vài phút.",
+      "Chất lượng dịch vụ rất tốt! Đội ngũ hỗ trợ mau chóng, phối hợp nhịp nhàng để hỗ trợ mấy ca khó. Linh hoạt xử lý mấy tình huống ngoài phạm vi trách nhiệm luôn. Rất tuyệt vời.",
     rating: 5,
-    avatarText: "MT",
+  },
+  {
+    id: "ta-quoc-khanh",
+    author: "Tạ Quốc Khánh",
+    company: "Công ty Cổ phần Jobke",
+    logo: "/social-proof/logos/logo-jobkey.png",
+    content:
+      "Đội ngũ hỗ trợ kỹ thuật nhiệt tình và nhanh chóng. Tôi sẽ giới thiệu thêm cho bạn bè và đối tác của mình về dịch vụ của InterData trong thời gian tới.",
+    rating: 5,
   },
 ];

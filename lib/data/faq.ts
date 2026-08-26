@@ -50,9 +50,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: "faq-07",
-    question: "Tôi có được toàn quyền quản trị (Full Root Access / Administrator) không?",
+    question: "Tôi có được toàn quyền quản trị (Full Root Access) không?",
     answer:
-      "Hoàn toàn có. Quý khách nhận toàn quyền quản trị cao nhất (Root đối với Linux hoặc Administrator đối với Windows Server). Bạn có thể tự do cài đặt bất kỳ gói phần mềm (Docker, Node.js, Python, NGINX, LiteSpeed, MySQL...), cấu hình tường lửa và tùy biến môi trường theo ý muốn.",
+      "Hoàn toàn có. Quý khách nhận toàn quyền Root trên máy chủ Linux, có thể tự do cài đặt các gói phần mềm như Docker, Node.js, Python, NGINX, LiteSpeed, MySQL, cấu hình tường lửa và tùy biến môi trường theo nhu cầu.",
     category: "Kỹ thuật & Quản trị",
   },
   {
@@ -87,7 +87,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "faq-12",
     question: "Tôi có thể cài đặt những hệ điều hành nào trên VPS AMD Gen 4?",
     answer:
-      "Hệ thống hỗ trợ cài đặt tự động 1-click hầu hết các hệ điều hành Linux phổ biến hiện nay như Ubuntu (20.04, 22.04, 24.04 LTS), Debian (11, 12), AlmaLinux, Rocky Linux, CentOS, cũng như hệ điều hành Windows Server (2016, 2019, 2022). Ngoài ra quý khách cũng có thể tự gắn file ISO tùy chỉnh qua VNC.",
+      "Hệ thống hỗ trợ cài đặt tự động 1-click nhiều bản phân phối Linux phổ biến như Ubuntu (20.04, 22.04, 24.04 LTS), Debian (11, 12), AlmaLinux, Rocky Linux, CentOS và Fedora. Ngoài ra, quý khách có thể tự gắn file ISO Linux tùy chỉnh và thao tác trực tiếp qua VNC Console.",
     category: "Kỹ thuật & Quản trị",
   },
   {
@@ -115,7 +115,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "faq-16",
     question: "Làm thế nào để liên hệ hỗ trợ kỹ thuật khi gặp sự cố trong quá trình sử dụng?",
     answer:
-      "Quý khách có thể gửi yêu cầu trợ giúp kỹ thuật 24/7/365 qua cổng Ticket tại https://support.interdata.vn/, gọi trực tiếp tổng đài hotline 1900 636 041, hoặc nhắn tin qua Livechat trên website interdata.vn. Đội ngũ kỹ sư trực ca cam kết phản hồi và xử lý nhanh chóng trong thời gian sớm nhất.",
+      "Quý khách có thể gửi yêu cầu trợ giúp kỹ thuật 24/7/365 qua cổng Ticket tại https://support.interdata.vn/, gọi trực tiếp tổng đài hotline 1900 636 822, hoặc nhắn tin qua Livechat trên website interdata.vn. Đội ngũ kỹ sư trực ca cam kết phản hồi và xử lý nhanh chóng trong thời gian sớm nhất.",
     category: "Dịch vụ & Hỗ trợ",
   },
 ];

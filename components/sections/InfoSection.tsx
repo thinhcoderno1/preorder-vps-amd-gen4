@@ -12,7 +12,7 @@ export function InfoSection() {
     <section className="bg-white text-text-on-light py-20 lg:py-24 border-b border-border-light">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <div className="text-center max-w-4xl mx-auto mb-12 space-y-3">
           <Badge variant="accent">
             <BookOpen className="w-3.5 h-3.5" />
             <span>KIẾN THỨC CHUYÊN SÂU</span>

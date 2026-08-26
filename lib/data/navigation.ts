@@ -11,9 +11,11 @@ export interface NavItem {
 export const TOPBAR_LINKS = {
   register: "https://support.interdata.vn/register.php",
   login: "https://support.interdata.vn/index.php?rp=/login",
-  phone: "1900 636 041",
+  phone: "1900 636 822",
   email: "support@interdata.vn",
 };
+
+const SHOW_SEO_HOSTING_20_IP = false;
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
   {
@@ -55,11 +57,6 @@ export const MAIN_NAV_ITEMS: NavItem[] = [
         label: "VPS Linux",
         href: "https://interdata.vn/vps-linux/",
         description: "Ubuntu, CentOS, Debian tối ưu hạ tầng",
-      },
-      {
-        label: "VPS Windows",
-        href: "https://interdata.vn/vps-windows-enterprise/",
-        description: "Giao diện Windows Server bản quyền mượt mà",
       },
       {
         label: "VPS n8n",
@@ -107,11 +104,15 @@ export const MAIN_NAV_ITEMS: NavItem[] = [
         href: "https://interdata.vn/nvme-cloud-hosting-1gbps/",
         description: "Cổng mạng 1Gbps kết hợp NVMe siêu tốc",
       },
-      {
-        label: "SEO Hosting 20 IP",
-        href: "https://interdata.vn/hosting/seo-hosting/",
-        description: "Nhiều dải IP Class C phục vụ hệ thống PBN",
-      },
+      ...(SHOW_SEO_HOSTING_20_IP
+        ? [
+            {
+              label: "SEO Hosting 20 IP",
+              href: "https://interdata.vn/hosting/seo-hosting/",
+              description: "Nhiều dải IP Class C phục vụ hệ thống PBN",
+            },
+          ]
+        : []),
       {
         label: "Singapore Hosting",
         href: "https://interdata.vn/hosting/singapore-hosting/",
@@ -129,10 +130,10 @@ export const MAIN_NAV_ITEMS: NavItem[] = [
 export const FOOTER_COLUMNS = {
   col1: {
     companyName: "CÔNG TY CỔ PHẦN INTER GROUP",
-    address: "211 Đường số 5, P. Bình Trưng, TP. Hồ Chí Minh",
+    address: "211 Đường số 5, P. Bình Trưng, TP. HCM",
     mapUrl: "https://maps.app.goo.gl/JdnrU5N9xWYKShqt5",
     taxCode: "0316918910",
-    phone: "1900 636 041",
+    phone: "1900 636 822",
     email: "support@interdata.vn",
   },
   col2: {
@@ -161,7 +162,7 @@ export const FOOTER_COLUMNS = {
     links: [
       { label: "Chính sách bảo mật", href: "https://interdata.vn/privacy-policy" },
       { label: "Chính sách xử lý khiếu nại", href: "https://interdata.vn/chinh-sach-xu-ly-khieu-nai" },
-      { label: "Cam kết dịch vụ (SLA)", href: "https://interdata.vn/service-level-agreement" },
+      { label: "Cam kết dịch vụ", href: "https://interdata.vn/service-level-agreement" },
       { label: "Điều khoản sử dụng dịch vụ", href: "https://interdata.vn/terms-and-condition" },
       { label: "Hình thức thanh toán", href: "https://interdata.vn/hinh-thuc-thanh-toan" },
       { label: "Hướng dẫn thanh toán trên VNPAY", href: "https://interdata.vn/huong-dan-thanh-toan-vnpay" },

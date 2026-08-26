@@ -17,7 +17,7 @@ export function BaseInfrastructureSection() {
     <section className="bg-white text-text-on-light py-20 lg:py-24 border-b border-border-light">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <div className="text-center max-w-4xl mx-auto mb-16 space-y-3">
           <Badge variant="accent">
             <Server className="w-3.5 h-3.5" />
             <span>NỀN TẢNG TIÊU CHUẨN</span>
@@ -26,7 +26,7 @@ export function BaseInfrastructureSection() {
             Nền Tảng Hạ Tầng VPS AMD Gen 4
           </h2>
           <p className="text-base sm:text-lg text-text-on-light-muted">
-            Mỗi nút tính toán đều được cấu thành từ các linh kiện phần cứng Enterprise cao cấp nhất.
+            Mỗi nút tính toán đều được cấu thành từ các linh kiện phần cứng Enterprise cao cấp.
           </p>
         </div>
 

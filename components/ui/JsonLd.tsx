@@ -54,7 +54,7 @@ export function JsonLd() {
     logo: "https://interdata.vn/thue-vps/LogoNewSlogan-09.png",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+84-1900-636-041",
+      telephone: "1900636822",
       contactType: "customer service",
       availableLanguage: ["Vietnamese", "English"],
     },

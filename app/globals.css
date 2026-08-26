@@ -51,6 +51,12 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
+h1, h2, h3 {
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -75,19 +81,159 @@ h1, h2, h3, h4, h5, h6 {
   outline-offset: 2px;
 }
 
+/* React Bits-inspired animated gradient, tuned to the AMD red palette. */
+.gradient-text {
+  display: inline-block;
+  color: transparent;
+  background-image: linear-gradient(to right, var(--gradient-text-colors));
+  background-position: 0% 50%;
+  background-repeat: repeat;
+  background-size: 300% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: gradient-text-shift var(--gradient-text-speed) linear infinite;
+  will-change: background-position;
+}
+
+@keyframes gradient-text-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-aurora {
+  overflow: hidden;
+  opacity: 0.62;
+}
+
+.aurora-container,
+.aurora-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.aurora-container canvas {
+  display: block;
+}
+
+.hero-aurora-shade {
+  background:
+    linear-gradient(90deg, rgba(10, 10, 10, 0.78) 0%, rgba(10, 10, 10, 0.5) 42%, rgba(10, 10, 10, 0.18) 72%, rgba(10, 10, 10, 0.3) 100%),
+    linear-gradient(180deg, rgba(10, 10, 10, 0.38), transparent 26%, transparent 68%, rgba(10, 10, 10, 0.76));
+}
+
 /* Pause marquee on hover */
 .marquee-container:hover .marquee-track {
   animation-play-state: paused;
 }
 
-/* Blend mask for seamless hero image integration */
-.hero-image-mask {
-  mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 98%);
-  -webkit-mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 98%);
+.feedback-toggle::before {
+  content: "Xem đầy đủ";
+}
+
+.feedback-toggle::after {
+  content: "↓";
+  margin-left: 6px;
+}
+
+details[open] .feedback-toggle::before {
+  content: "Thu gọn";
+}
+
+details[open] .feedback-toggle::after {
+  content: "↑";
+}
+
+@media (max-width: 640px) {
+  .marquee-container {
+    overflow-x: auto !important;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .marquee-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .marquee-track {
+    animation: none !important;
+  }
+}
+
+/* Seamless hero illustration: the image dissolves into the section background. */
+.seamless-hero-visual {
+  position: relative;
+  isolation: isolate;
+  min-height: 500px;
+}
+
+.seamless-hero-ambient {
+  position: absolute;
+  z-index: -2;
+  inset: 10% 2%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 58% 48%, rgba(237, 28, 36, 0.22), rgba(237, 28, 36, 0.07) 38%, transparent 70%);
+  filter: blur(24px);
+}
+
+.seamless-hero-image {
+  position: absolute;
+  z-index: 1;
+  inset: 4% -7%;
+  filter: saturate(1.08) contrast(1.08) brightness(0.9);
+  mask-image: radial-gradient(ellipse 54% 50% at 54% 50%, #000 30%, rgba(0, 0, 0, 0.88) 47%, rgba(0, 0, 0, 0.46) 65%, rgba(0, 0, 0, 0.12) 78%, transparent 88%);
+  -webkit-mask-image: radial-gradient(ellipse 54% 50% at 54% 50%, #000 30%, rgba(0, 0, 0, 0.88) 47%, rgba(0, 0, 0, 0.46) 65%, rgba(0, 0, 0, 0.12) 78%, transparent 88%);
+  mix-blend-mode: screen;
+}
+
+.seamless-hero-image::after {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(10, 10, 10, 0.32), transparent 38%, transparent 58%, rgba(10, 10, 10, 0.78)),
+    radial-gradient(ellipse 52% 48% at 54% 50%, transparent 32%, rgba(10, 10, 10, 0.18) 50%, rgba(10, 10, 10, 0.62) 72%, #0a0a0a 90%);
+  content: "";
+}
+
+@media (max-width: 640px) {
+  .seamless-hero-visual { min-height: 410px; }
+  .seamless-hero-image { inset: 3% -11%; }
+}
+
+/* Progressive scroll reveal: content remains visible when JavaScript is unavailable. */
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scroll-reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
 }
 
 /* Accessibility: Respect Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
+  .hero-aurora {
+    opacity: 0.42;
+  }
+
+  .gradient-text {
+    animation: none;
+    background-position: 50% 50%;
+    will-change: auto;
+  }
+
+  .scroll-reveal,
+  .scroll-reveal.is-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
   *,
   *::before,
   *::after {

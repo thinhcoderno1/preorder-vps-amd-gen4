@@ -10,7 +10,7 @@ export function PricingSection() {
     <section id="pricing" className="bg-paper text-text-on-light py-20 lg:py-24 border-b border-border-light">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <div className="text-center max-w-4xl mx-auto mb-16 space-y-3">
           <div className="flex items-center justify-center gap-2">
             <Badge variant="accent">
               <Sparkles className="w-3.5 h-3.5" />
@@ -21,7 +21,7 @@ export function PricingSection() {
             Bảng Giá Pre-Order VPS AMD Gen 4
           </h2>
           <p className="text-base sm:text-lg text-text-on-light-muted">
-            Nhận mức giá ưu đãi giảm 30% vĩnh viễn và ưu tiên cấp máy đầu tiên khi mở bán chính thức.
+            Nhận mức giá ưu đãi giảm 30% vĩnh viễn và ưu tiên đầu tiên khi mở bán chính thức.
           </p>
         </div>
 

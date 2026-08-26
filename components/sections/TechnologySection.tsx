@@ -9,7 +9,7 @@ export function TechnologySection() {
     <section className="bg-ink text-text-on-dark py-20 lg:py-28 border-b border-border-dark relative overflow-hidden">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16 lg:mb-20 space-y-3">
+        <div className="max-w-4xl mb-16 lg:mb-20 space-y-3">
           <Badge variant="accent">
             <Cpu className="w-3.5 h-3.5" />
             <span>KIẾN TRÚC & PHẦN CỨNG</span>

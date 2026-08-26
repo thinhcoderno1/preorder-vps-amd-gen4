@@ -17,7 +17,7 @@ export function BenefitsSection() {
     <section className="bg-paper text-text-on-light py-20 lg:py-24 border-b border-border-light">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <div className="text-center max-w-4xl mx-auto mb-16 space-y-3">
           <Badge variant="accent">
             <Award className="w-3.5 h-3.5" />
             <span>CAM KẾT DỊCH VỤ</span>
@@ -26,7 +26,7 @@ export function BenefitsSection() {
             Lợi Ích Khi Dùng VPS AMD Gen 4 Tại InterData
           </h2>
           <p className="text-base sm:text-lg text-text-on-light-muted">
-            Trải nghiệm dịch vụ lưu trữ đám mây toàn diện với tiêu chuẩn vận hành và hỗ trợ hàng đầu.
+            Trải nghiệm dịch vụ máy chủ ảo toàn diện với tiêu chuẩn vận hành và hỗ trợ hàng đầu.
           </p>
         </div>
 

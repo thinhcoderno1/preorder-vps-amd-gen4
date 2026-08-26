@@ -20,7 +20,7 @@ export function PreOrderBenefitsSection() {
           <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-accent/15 rounded-full blur-[100px] pointer-events-none" />
 
           {/* Header */}
-          <div className="max-w-3xl mb-12 space-y-3">
+          <div className="max-w-4xl mb-12 space-y-3">
             <Badge variant="accent">
               <Gift className="w-3.5 h-3.5" />
               <span>ĐẶC QUYỀN ĐẶT TRƯỚC</span>

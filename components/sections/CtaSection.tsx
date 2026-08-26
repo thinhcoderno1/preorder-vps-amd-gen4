@@ -16,8 +16,8 @@ export function CtaSection() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
-            Sẵn Sàng Nâng Tầm Hạ Tầng Với
-            <span className="block text-accent mt-1">VPS AMD EPYC Gen 4?</span>
+            Sẵn Sàng Nâng Tầm Hạ Tầng Với{" "}
+            <span className="text-accent">VPS AMD EPYC Gen 4?</span>
           </h2>
 
           <p className="text-sm sm:text-base text-text-on-dark-muted max-w-2xl mx-auto leading-relaxed">
@@ -31,7 +31,7 @@ export function CtaSection() {
             </Button>
 
             <Button
-              href="https://interdata.vn/contact"
+              href="tel:1900636822"
               variant="secondary-dark"
               size="lg"
               className="w-full sm:w-auto gap-2"

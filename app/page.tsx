@@ -1,6 +1,7 @@
 import React from "react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { FloatingContact } from "@/components/layout/FloatingContact";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { PricingSection } from "@/components/sections/PricingSection";
 import { TechnologySection } from "@/components/sections/TechnologySection";
@@ -15,12 +16,14 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { CtaSection } from "@/components/sections/CtaSection";
 import { InfoSection } from "@/components/sections/InfoSection";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export default function HomePage() {
   return (
     <>
       {/* Schema.org Structured Data */}
       <JsonLd />
+      <ScrollReveal />
 
       {/* 1. Header (Sticky with Topbar & Dropdown) */}
       <Header />
@@ -66,6 +69,8 @@ export default function HomePage() {
         {/* 14. SEO Info Section (1000-1500 words article with fade & toggle) */}
         <InfoSection />
       </main>
+
+      <FloatingContact />
 
       {/* 15. Footer (5 columns, single-line links, company details) */}
       <Footer />

@@ -2,6 +2,8 @@ import React from "react";
 import Image from "next/image";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
+import { Aurora } from "@/components/ui/Aurora";
+import { GradientText } from "@/components/ui/GradientText";
 import { Cpu, Zap, HardDrive, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 
 export function HeroSection() {
@@ -14,11 +16,16 @@ export function HeroSection() {
 
   return (
     <section className="relative bg-ink text-text-on-dark pt-12 pb-20 lg:pt-16 lg:pb-28 overflow-hidden border-b border-border-dark">
+      <div className="hero-aurora absolute inset-0 z-0 pointer-events-none" aria-hidden="true">
+        <Aurora />
+      </div>
+      <div className="hero-aurora-shade absolute inset-0 z-[1] pointer-events-none" aria-hidden="true" />
+
       {/* Subtle Background Red Ambient Glow behind visual */}
       <div className="absolute top-1/4 right-10 w-[500px] h-[500px] bg-accent/10 rounded-full blur-[140px] pointer-events-none -z-10" />
       <div className="absolute bottom-10 left-1/3 w-[300px] h-[300px] bg-orange-600/5 rounded-full blur-[120px] pointer-events-none -z-10" />
 
-      <div className="max-w-[1200px] mx-auto px-6 lg:px-8">
+      <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           {/* Left Column (55% / 7 cols) */}
           <div className="lg:col-span-7 space-y-6">
@@ -33,8 +40,8 @@ export function HeroSection() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.6rem] font-bold tracking-tight text-white leading-[1.12]">
-              VPS AMD EPYC Gen 4
-              <span className="block text-accent mt-1">Sức Mạnh Zen 4 & RAM DDR5</span>
+              VPS AMD EPYC Gen 4{" "}
+              <GradientText animationSpeed={9}>Sức Mạnh Zen 4 & DDR5</GradientText>
             </h1>
 
             <p className="text-base sm:text-lg text-text-on-dark-muted leading-relaxed max-w-[65ch]">
@@ -76,32 +83,25 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column (45% / 5 cols) - Seamless Chip Visual */}
+          {/* Right Column (45% / 5 cols) - Seamless hero visual */}
           <div className="lg:col-span-5 relative flex justify-center items-center">
-            <div className="relative w-full max-w-[460px] aspect-[4/3] sm:aspect-square flex items-center justify-center">
-              {/* Soft Ambient Ring */}
-              <div className="absolute inset-4 rounded-full bg-gradient-to-tr from-accent/20 via-orange-500/10 to-transparent blur-2xl -z-10" />
+            <div
+              className="seamless-hero-visual w-full max-w-[520px]"
+              role="img"
+              aria-label="Minh họa máy chủ AMD EPYC Gen 4 kết nối với hạ tầng VPS"
+            >
+              <div className="seamless-hero-ambient" aria-hidden="true" />
 
-              {/* Seamless Chip Image with Mask Overlay */}
-              <div className="relative w-full h-full hero-image-mask flex items-center justify-center">
+              <div className="seamless-hero-image" aria-hidden="true">
                 <Image
                   src="https://www.amd.com/content/dam/amd/en/images/products/data-centers/2648492-epyc-4004-teaser.jpg"
-                  alt="Vi xử lý máy chủ AMD EPYC Gen 4 thế hệ mới cho hạ tầng Cloud VPS"
+                  alt=""
                   fill
                   priority
                   unoptimized
-                  className="object-contain filter contrast-[1.05] brightness-95"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 480px"
+                  className="object-contain"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1200px) 44vw, 540px"
                 />
-              </div>
-
-              {/* Overlay Badge */}
-              <div className="absolute -bottom-2 -left-2 sm:bottom-4 sm:left-4 bg-surface-2/95 border border-border-dark/80 rounded-sm p-3 shadow-xl backdrop-blur-md flex items-center gap-3">
-                <div className="w-2.5 h-2.5 rounded-full bg-signal-up animate-pulse" />
-                <div>
-                  <div className="text-xs font-semibold text-white">Sẵn sàng phân bổ</div>
-                  <div className="text-[10px] text-text-on-dark-muted">Khai phóng hiệu năng Zen 4</div>
-                </div>
               </div>
             </div>
           </div>

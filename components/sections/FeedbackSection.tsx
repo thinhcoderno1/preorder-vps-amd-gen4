@@ -1,73 +1,87 @@
-"use client";
-
-import React from "react";
+import Image from "next/image";
 import { CUSTOMER_FEEDBACKS } from "@/lib/data/feedbacks";
 import { Badge } from "@/components/ui/Badge";
 import { MessageSquareQuote, Star } from "lucide-react";
 
 export function FeedbackSection() {
-  // Duplicate array for continuous marquee loop
   const feedbacksLoop = [...CUSTOMER_FEEDBACKS, ...CUSTOMER_FEEDBACKS];
 
   return (
-    <section className="bg-paper text-text-on-light py-20 lg:py-24 border-b border-border-light overflow-hidden">
-      <div className="max-w-[1200px] mx-auto px-6 lg:px-8 mb-12">
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-3">
+    <section className="overflow-hidden border-b border-border-light bg-paper py-20 text-text-on-light lg:py-24">
+      <div className="mx-auto mb-12 max-w-[1200px] px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl space-y-3 text-center">
           <Badge variant="accent">
-            <MessageSquareQuote className="w-3.5 h-3.5" />
+            <MessageSquareQuote className="h-3.5 w-3.5" />
             <span>ĐÁNH GIÁ THỰC TẾ</span>
           </Badge>
-          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-text-on-light">
-            Khách Hàng Nói Gì Về InterData?
+          <h2 className="text-3xl font-bold tracking-tight text-text-on-light sm:text-4xl">
+            Khách hàng nói gì về InterData?
           </h2>
-          <p className="text-base sm:text-lg text-text-on-light-muted">
-            Hơn 15.000+ cá nhân và doanh nghiệp đã tin tưởng lựa chọn hạ tầng lưu trữ của chúng tôi.
+          <p className="text-base text-text-on-light-muted sm:text-lg">
+            Trải nghiệm thực tế từ doanh nghiệp, agency và đội ngũ đang vận hành
+            website trên hạ tầng InterData.
           </p>
         </div>
       </div>
 
-      {/* Infinite Marquee Carousel */}
-      <div className="relative w-full overflow-hidden marquee-container py-4">
-        {/* Left / Right edge fades */}
-        <div className="absolute left-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-r from-paper to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-12 sm:w-24 bg-gradient-to-l from-paper to-transparent z-10 pointer-events-none" />
+      <div
+        className="marquee-container relative w-full overflow-hidden py-4"
+        aria-label="Đánh giá của khách hàng"
+      >
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-paper to-transparent sm:w-24" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-paper to-transparent sm:w-24" />
 
-        <div className="flex gap-6 w-max animate-marquee marquee-track">
-          {feedbacksLoop.map((fb, idx) => (
-            <div
-              key={`${fb.id}-${idx}`}
-              className="w-[340px] sm:w-[380px] p-6 rounded-md bg-white border border-border-light shadow-card-light flex flex-col justify-between shrink-0"
+        <div className="marquee-track flex w-max animate-marquee gap-6">
+          {feedbacksLoop.map((feedback, index) => (
+            <article
+              key={`${feedback.id}-${index}`}
+              className="flex min-h-[390px] w-[340px] shrink-0 snap-start flex-col rounded-md border border-border-light bg-white p-6 shadow-card-light sm:w-[390px]"
             >
-              <div className="space-y-4">
-                {/* 5 Stars Rating */}
-                <div className="flex items-center gap-1 text-amber-500">
-                  {[...Array(fb.rating)].map((_, sIdx) => (
-                    <Star key={sIdx} className="w-4 h-4 fill-amber-500" />
+              <div className="mb-5 flex items-center justify-between gap-4">
+                <div className="flex h-14 w-[124px] items-center justify-center rounded-sm border border-border-light bg-white px-3 py-2">
+                  <Image
+                    src={feedback.logo}
+                    alt={`Logo ${feedback.company}`}
+                    width={110}
+                    height={38}
+                    className="max-h-9 w-auto max-w-full object-contain"
+                  />
+                </div>
+                <div
+                  className="flex items-center gap-1 text-amber-500"
+                  aria-label={`${feedback.rating} trên 5 sao`}
+                >
+                  {Array.from({ length: feedback.rating }).map((_, starIndex) => (
+                    <Star
+                      key={starIndex}
+                      className="h-4 w-4 fill-amber-500"
+                      aria-hidden="true"
+                    />
                   ))}
                 </div>
-
-                {/* Content */}
-                <p className="text-xs sm:text-sm text-text-on-light leading-relaxed italic">
-                  &ldquo;{fb.content}&rdquo;
-                </p>
               </div>
 
-              {/* Author Info */}
-              <div className="pt-4 mt-4 border-t border-border-light flex items-center gap-3">
-                <div className="w-10 h-10 rounded-sm bg-ink text-white font-bold text-xs flex items-center justify-center font-mono">
-                  {fb.avatarText}
-                </div>
-                <div>
-                  <h4 className="text-sm font-bold text-text-on-light tracking-tight">
-                    {fb.author}
-                  </h4>
-                  <p className="text-[11px] text-accent font-semibold">
-                    {fb.position} · {fb.company}
+              <details className="group mb-5">
+                <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  <p className="min-h-[164px] text-sm leading-relaxed text-text-on-light line-clamp-6 group-open:min-h-0 group-open:line-clamp-none">
+                    &ldquo;{feedback.content}&rdquo;
                   </p>
-                </div>
-              </div>
-            </div>
+                  <span
+                    className="feedback-toggle mt-3 inline-flex text-xs font-bold text-accent"
+                    aria-hidden="true"
+                  />
+                </summary>
+              </details>
+
+              <footer className="mt-auto border-t border-border-light pt-4">
+                <h3 className="text-sm font-bold tracking-tight text-text-on-light">
+                  {feedback.author}
+                </h3>
+                <p className="mt-1 text-xs font-semibold leading-relaxed text-accent">
+                  {feedback.company}
+                </p>
+              </footer>
+            </article>
           ))}
         </div>
       </div>

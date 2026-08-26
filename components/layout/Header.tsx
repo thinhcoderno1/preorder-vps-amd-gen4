@@ -148,11 +148,6 @@ export function Header() {
                             <div className="text-sm font-medium text-white group-hover:text-accent transition-colors flex items-center justify-between">
                               <span>{subItem.label}</span>
                             </div>
-                            {subItem.description && (
-                              <p className="text-xs text-text-on-dark-muted mt-0.5 line-clamp-1">
-                                {subItem.description}
-                              </p>
-                            )}
                           </a>
                         ))}
                       </div>
@@ -234,9 +229,6 @@ export function Header() {
                               className="block py-1.5 text-sm text-text-on-dark-muted hover:text-white"
                             >
                               <div className="font-medium text-white">{subItem.label}</div>
-                              {subItem.description && (
-                                <div className="text-xs text-text-on-dark-muted">{subItem.description}</div>
-                              )}
                             </a>
                           ))}
                         </div>

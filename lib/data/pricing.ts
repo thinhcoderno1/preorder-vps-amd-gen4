@@ -63,7 +63,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       ip: "01 IPv4 Riêng (Hỗ trợ IPv6)",
       backup: "Tự động sao lưu hàng tuần",
       port: "Port mạng 1Gbps trong nước",
-      os: "Linux / Windows Server",
+      os: "Linux (Ubuntu / Debian / AlmaLinux)",
     },
     highlights: [
       "Xử lý mượt mà tác vụ đa luồng đồng thời",
@@ -89,7 +89,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       ip: "01 IPv4 Riêng (Hỗ trợ IPv6)",
       backup: "Tự động sao lưu hàng tuần",
       port: "Port mạng 1Gbps trong nước",
-      os: "Linux / Windows Server",
+      os: "Linux (Ubuntu / Debian / AlmaLinux)",
     },
     highlights: [
       "Bộ nhớ RAM DDR5 dung lượng lớn 8GB",
@@ -115,7 +115,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       ip: "01 IPv4 Riêng (Hỗ trợ IPv6)",
       backup: "Tự động sao lưu hàng tuần",
       port: "Port mạng 1Gbps trong nước",
-      os: "Linux / Windows Server",
+      os: "Linux (Ubuntu / Debian / AlmaLinux)",
     },
     highlights: [
       "Sức mạnh 8 Cores Zen 4 đa luồng thực thụ",

@@ -14,7 +14,7 @@ export const TECHNOLOGY_ITEMS: TechnologyItem[] = [
   {
     id: "tech-performance",
     badge: "01 · HIỆU NĂNG & KIẾN TRÚC",
-    title: "Kiến trúc Zen 4 tiến trình 5nm đột phá — Tăng 14% IPC",
+    title: "Kiến trúc Zen 4 tiến trình 5nm đột phá - Tăng 14% IPC",
     summary:
       "Dòng vi xử lý AMD EPYC Gen 4 thiết lập chuẩn mực mới về sức mạnh tính toán đám mây. Sở hữu vi kiến trúc Zen 4 tiên tiến sản xuất trên tiến trình 5nm, mang lại hiệu suất đơn nhân lẫn đa nhân vượt trội cho mọi workload nặng.",
     metrics: [
@@ -56,7 +56,7 @@ export const TECHNOLOGY_ITEMS: TechnologyItem[] = [
   {
     id: "tech-security",
     badge: "03 · BẢO MẬT PHẦN CỨNG ĐA TẦNG",
-    title: "AMD Infinity Guard — Lá chắn bảo vệ dữ liệu toàn diện",
+    title: "AMD Infinity Guard - Lá chắn bảo vệ dữ liệu toàn diện",
     summary:
       "Bộ công nghệ bảo mật tích hợp sẵn trong silicon phần cứng giúp mã hóa bộ nhớ và bảo vệ máy ảo VPS an toàn tuyệt đối trước các nguy cơ tấn công xâm nhập.",
     metrics: [

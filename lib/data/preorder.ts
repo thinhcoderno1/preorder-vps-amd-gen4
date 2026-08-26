@@ -10,7 +10,7 @@ export const PREORDER_BENEFITS: PreOrderBenefit[] = [
   {
     id: "pre-discount",
     iconName: "BadgePercent",
-    title: "Mức Giá Tốt Nhất — Ưu Đãi Giảm 30%",
+    title: "Mức Giá Tiết Kiệm — Ưu Đãi Giảm 30%",
     subtitle: "Áp dụng trọn đời chu kỳ sử dụng",
     description:
       "Khách hàng đăng ký trong giai đoạn Pre-order sẽ nhận mức giá đặc quyền giảm 30% và được giữ nguyên mức ưu đãi này trong suốt các kỳ gia hạn tiếp theo.",
