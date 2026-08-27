@@ -31,10 +31,10 @@ export function PricingSection() {
             return (
               <div
                 key={plan.id}
-                className={`relative flex flex-col justify-between rounded-md bg-white border transition-all duration-200 ${
+                className={`relative flex flex-col justify-between rounded-md bg-white border transition-all duration-200 hover:-translate-y-1.5 ${
                   plan.popular
-                    ? "border-accent shadow-card-light ring-2 ring-accent/20 scale-[1.02] z-10"
-                    : "border-border-light hover:border-text-on-light-muted/30 shadow-sm"
+                    ? "border-accent shadow-card-light ring-2 ring-accent/20 scale-[1.02] z-10 hover:shadow-lg"
+                    : "border-border-light hover:border-text-on-light-muted/30 shadow-sm hover:shadow-md"
                 } p-6`}
               >
                 {/* Popular Tag */}
